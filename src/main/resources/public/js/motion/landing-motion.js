@@ -51,7 +51,11 @@ export function initLandingMotion({ shell, win = window }) {
   const success = shell.querySelector("#signup-success");
 
   const reduced = () => reducedQuery.matches;
-  const engineEnabled = () => !reduced() && fineQuery.matches && !shell.hidden;
+  // Safari (the only browser with GestureEvent) keeps its own trackpad scrolling: WebKit throttles
+  // animation frames (30 fps on battery), so a frame-driven glide visibly stutters there, while
+  // Safari's native scrolling runs at full rate and already has momentum. Scenes still scrub.
+  const nativeMomentum = "GestureEvent" in win;
+  const engineEnabled = () => !reduced() && !nativeMomentum && fineQuery.matches && !shell.hidden;
   const headerHeight = () => header?.offsetHeight || 0;
 
   const engine = createScrollEngine({ win, isEnabled: engineEnabled });
@@ -221,6 +225,7 @@ export function initLandingMotion({ shell, win = window }) {
 
   return {
     engineEnabled,
+    nativeMomentum,
     scrollTo: (targetY, options) => engine.scrollTo(targetY, options),
     destroy
   };

@@ -3927,6 +3927,12 @@ function smoothScrollToSection(targetId, { duration = 560 } = {}) {
     landingMotion.scrollTo(targetY, { duration: clampedDuration });
     return;
   }
+  // Safari throttles animation frames (30 fps on battery), so a frame-driven glide steps there;
+  // its built-in smooth scroll runs at full rate.
+  if (landingMotion?.nativeMomentum && !reducedMotion() && Math.abs(distance) >= 2) {
+    window.scrollTo({ top: targetY, behavior: "smooth" });
+    return;
+  }
   // Each frame jumps straight to its position ("instant"), so the page's CSS smooth scrolling
   // doesn't start a second animation on every frame and make this one stutter.
   if (reducedMotion() || Math.abs(distance) < 2) {
