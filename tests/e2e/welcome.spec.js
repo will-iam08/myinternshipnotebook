@@ -345,10 +345,12 @@ test.describe("1. Hero section", () => {
 
     const expectedTimes = [0, 5, 10, 15, 20, 25];
     for (let index = expectedTimes.length - 1; index >= 0; index--) {
-      await pills.nth(index).click();
-      // Read the position straight after the click: the clip keeps playing and loops at 30s,
-      // so on a slow run the checks below could otherwise let it wrap past the end back to 0.
-      const currentTime = await video.evaluate(el => el.currentTime);
+      // Click and read the position in one step: the clip plays on after the seek, so any delay
+      // between the two (a loaded machine, actionability waits) would count against the seek.
+      const currentTime = await pills.nth(index).evaluate(el => {
+        el.click();
+        return document.getElementById("hero-video").currentTime;
+      });
       expect(Math.abs(currentTime - expectedTimes[index])).toBeLessThan(1.0);
       await expect(pills.nth(index)).toHaveAttribute("aria-pressed", "true");
       await expect(pills.nth(index)).toHaveClass(/is-active/);

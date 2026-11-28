@@ -285,3 +285,20 @@ test("Safari keeps its own trackpad scrolling: no engine glide, scenes still scr
   expect(prevented).toBe(false);
   expect(await sceneProgressAt(page, "pipeline", 0.5)).toBeGreaterThan(0.45);
 });
+
+test("in Safari, nav links use the browser's own smooth scroll", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== "desktop-chromium", "Simulates desktop Safari on a fine pointer");
+  await page.addInitScript(() => {
+    window.GestureEvent = function GestureEvent() {};
+    window.__scrollCalls = [];
+    const native = window.scrollTo.bind(window);
+    window.scrollTo = (...args) => { window.__scrollCalls.push(typeof args[0] === "object" ? args[0].behavior : "position"); return native(...args); };
+  });
+  await openWelcome(page);
+  await page.evaluate(() => { window.__scrollCalls.length = 0; });
+  await page.locator('.landing-nav-link[data-scroll-to="features"]').click();
+  await expect(page.locator("#features")).toBeInViewport();
+  const calls = await page.evaluate(() => window.__scrollCalls);
+  expect(calls).toContain("smooth");
+  expect(calls.filter(behavior => behavior === "instant").length).toBe(0);
+});

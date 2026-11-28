@@ -225,6 +225,7 @@ export function initLandingMotion({ shell, win = window }) {
 
   return {
     engineEnabled,
+    nativeMomentum,
     scrollTo: (targetY, options) => engine.scrollTo(targetY, options),
     destroy
   };
