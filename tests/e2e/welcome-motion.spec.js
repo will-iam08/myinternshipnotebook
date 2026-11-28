@@ -13,7 +13,6 @@ test.afterEach(() => {
 });
 
 const scrollY = page => page.evaluate(() => window.scrollY);
-const nextFrame = page => page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => resolve())));
 
 async function openDesktopWelcome(page, testInfo) {
   test.skip(testInfo.project.name !== "desktop-chromium", "Wheel glide is desktop only");
@@ -25,12 +24,18 @@ async function openDesktopWelcome(page, testInfo) {
 test.describe("desktop momentum scrolling", () => {
   test("one wheel turn glides over several frames and settles on its target", async ({ page }, testInfo) => {
     await openDesktopWelcome(page, testInfo);
-    await page.mouse.wheel(0, 400);
-    const seen = [];
-    for (let i = 0; i < 5; i++) {
-      await nextFrame(page);
-      seen.push(await scrollY(page));
-    }
+    // Send the wheel turn and sample the next frames inside the page: across separate round trips a
+    // slow machine can finish the half-second glide before the first sample arrives.
+    const seen = await page.evaluate(async () => {
+      const target = document.elementFromPoint(640, 400) || document.body;
+      target.dispatchEvent(new WheelEvent("wheel", { deltaY: 400, clientX: 640, clientY: 400, bubbles: true, cancelable: true }));
+      const samples = [];
+      for (let i = 0; i < 5; i++) {
+        await new Promise(resolve => requestAnimationFrame(resolve));
+        samples.push(window.scrollY);
+      }
+      return samples;
+    });
     expect(seen[0]).toBeGreaterThan(0);
     expect(seen[0]).toBeLessThan(400);
     for (let i = 1; i < seen.length; i++) expect(seen[i]).toBeGreaterThanOrEqual(seen[i - 1]);
@@ -301,4 +306,65 @@ test("in Safari, nav links use the browser's own smooth scroll", async ({ page }
   const calls = await page.evaluate(() => window.__scrollCalls);
   expect(calls).toContain("smooth");
   expect(calls.filter(behavior => behavior === "instant").length).toBe(0);
+});
+
+/**
+ * Largest brightness jump (0-255) between adjacent pixel rows in a thin strip of empty page margin
+ * centred on `top`. A hard seam between two section colours shows up as a jump of 100+.
+ */
+async function seamJump(page, top) {
+  await page.evaluate(async y => {
+    window.scrollTo({ top: Math.max(0, Math.round(y - innerHeight / 2)), behavior: "instant" });
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  }, top);
+  await page.waitForTimeout(250);
+  const viewportTop = await page.evaluate(y => y - scrollY, top);
+  // The outer 2-14px stays empty on every section (copy starts at 24px or more).
+  const clip = { x: 2, y: Math.max(80, Math.round(viewportTop - 160)), width: 12, height: 320 };
+  const png = (await page.screenshot({ clip })).toString("base64");
+  return page.evaluate(async data => {
+    const image = new Image();
+    image.src = `data:image/png;base64,${data}`;
+    await image.decode();
+    const canvas = Object.assign(document.createElement("canvas"), { width: image.width, height: image.height });
+    const context = canvas.getContext("2d");
+    context.drawImage(image, 0, 0);
+    const { data: pixels } = context.getImageData(0, 0, image.width, image.height);
+    const rows = [];
+    for (let y = 0; y < image.height; y++) {
+      let sum = 0;
+      for (let x = 0; x < image.width; x++) {
+        const i = (y * image.width + x) * 4;
+        sum += 0.2126 * pixels[i] + 0.7152 * pixels[i + 1] + 0.0722 * pixels[i + 2];
+      }
+      rows.push(sum / image.width);
+    }
+    let jump = 0;
+    for (let y = 1; y < rows.length; y++) jump = Math.max(jump, Math.abs(rows[y] - rows[y - 1]));
+    return Math.round(jump);
+  }, png);
+}
+
+test("every boundary between welcome sections blends with no hard seam, in both themes", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== "desktop-chromium", "Desktop layout");
+  test.setTimeout(90_000); // 18 boundary screenshots
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openWelcome(page);
+  await page.evaluate(() => document.querySelectorAll("[data-reveal]").forEach(el => el.classList.add("is-revealed")));
+  for (const theme of ["light", "dark"]) {
+    await page.evaluate(value => { document.documentElement.dataset.theme = value; }, theme);
+    const boundaries = await page.evaluate(() => {
+      const parts = [".landing-hero", ".landing-features > .landing-section-inner", ...[...document.querySelectorAll("[data-scene]")].map(el => `[data-scene="${el.dataset.scene}"]`), ".landing-signup", ".landing-footer"];
+      return parts.slice(1).map((selector, i) => {
+        // A boundary is where one part ends and the next begins; a bridge between them counts as part of the join.
+        const previous = document.querySelector(parts[i]).getBoundingClientRect();
+        const next = document.querySelector(selector).getBoundingClientRect();
+        return { name: `${parts[i]} -> ${selector}`, top: (previous.bottom + next.top) / 2 + scrollY };
+      });
+    });
+    for (const boundary of boundaries) {
+      const jump = await seamJump(page, boundary.top);
+      expect(jump, `${theme}: ${boundary.name}`).toBeLessThanOrEqual(12);
+    }
+  }
 });
