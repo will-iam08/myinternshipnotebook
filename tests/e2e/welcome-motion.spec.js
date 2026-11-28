@@ -268,3 +268,20 @@ test.describe("final review fixes", () => {
     expect(await hero.locator(".reveal-word").first().getAttribute("aria-hidden")).toBe("true");
   });
 });
+
+test("Safari keeps its own trackpad scrolling: no engine glide, scenes still scrub", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== "desktop-chromium", "Simulates desktop Safari on a fine pointer");
+  // GestureEvent exists only in Safari; WebKit throttles animation frames (30 fps on battery),
+  // so a frame-driven glide stutters there while native scrolling stays smooth.
+  await page.addInitScript(() => { window.GestureEvent = function GestureEvent() {}; });
+  await openWelcome(page);
+  await expect(page.locator("html")).not.toHaveClass(/motion-engine/);
+  await expect(page.locator("#landing-shell")).toHaveClass(/motion-ready/);
+  const prevented = await page.evaluate(() => {
+    const event = new WheelEvent("wheel", { deltaY: 100, bubbles: true, cancelable: true });
+    document.querySelector("#landing-main").dispatchEvent(event);
+    return event.defaultPrevented;
+  });
+  expect(prevented).toBe(false);
+  expect(await sceneProgressAt(page, "pipeline", 0.5)).toBeGreaterThan(0.45);
+});
