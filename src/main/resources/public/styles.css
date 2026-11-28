@@ -4170,3 +4170,133 @@ html:has(#landing-shell:not([hidden])):not(.motion-engine) {
   border-bottom-color: rgba(255, 255, 255, .08);
   color: #f5f5f7;
 }
+
+/* ==========================================================================
+   One surface family for the welcome page (Neon's palette). Every section edge is a flat
+   anchor colour, and graded bridges join light and dark sections, so nothing meets at a seam.
+   ========================================================================== */
+.landing-shell {
+  --surface-paper: #f7f5f0;
+  --surface-lift: #fcfbf8;
+  --surface-alt: #f7f5f0;
+  --surface-obsidian: #0b0e14;
+  --surface-obsidian-lift: #131824;
+  --surface-footer: #efece5;
+  /* A warm-stone S-curve: a short or two-stop light-to-dark ramp bands and turns cold grey mid-way. */
+  --bridge-stops: #f7f5f0 0%, #f4f2ec 10%, #ece9e2 20%, #dbd7ce 31%, #b9b5ac 43%, #888682 55%, #55565b 67%, #2d3039 79%, #161a23 90%, #0b0e14 100%;
+  background: var(--surface-paper);
+}
+:root[data-theme="dark"] .landing-shell {
+  --surface-paper: #0c0f16;
+  --surface-lift: #182030;
+  --surface-alt: #111621;
+  --surface-obsidian: #090c12;
+  --surface-obsidian-lift: #101520;
+  --surface-footer: #080a0f;
+}
+
+/* Hero: no dividing line; its glows fade out well above its bottom edge. */
+.landing-hero { border-bottom: 0; isolation: isolate; position: relative; }
+.landing-hero::before {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 68%);
+  background:
+    radial-gradient(40% 50% at 12% 18%, rgba(217, 78, 40, .06), transparent 70%),
+    radial-gradient(40% 50% at 88% 22%, rgba(37, 99, 235, .05), transparent 70%);
+  content: "";
+  inset: 0;
+  mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 68%);
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+}
+
+/* Scene canvases: flat edge colour plus a centred light that is fully transparent before every edge. */
+.scene { background: var(--canvas-color); }
+.scene[data-canvas="light"] {
+  --canvas-color: var(--surface-alt);
+  --canvas-image: radial-gradient(65% 55% at 50% 42%, var(--surface-lift), transparent 72%);
+}
+:root[data-theme="dark"] .scene[data-canvas="light"] {
+  --canvas-color: var(--surface-alt);
+  --canvas-image: radial-gradient(65% 55% at 50% 42%, var(--surface-lift), transparent 72%);
+  --card: #1a2232;
+  --line: #2a3446;
+}
+.scene[data-canvas="dark"] {
+  --canvas-color: var(--surface-obsidian);
+  --canvas-image: radial-gradient(60% 50% at 50% 45%, var(--surface-obsidian-lift), transparent 72%);
+}
+/* The stage's ::before now carries the dark scenes' warm and cool glows (grain moved page-wide),
+   masked so the glows reach zero before the top and bottom edges. */
+.scene > [data-scene-stage]::before,
+:is(.scene[data-canvas="dark"], :root[data-theme="dark"] .scene) > [data-scene-stage]::before {
+  background-image: none;
+  mix-blend-mode: normal;
+  opacity: 1;
+}
+.scene[data-canvas="dark"] > [data-scene-stage]::before {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 80%, transparent 100%);
+  background-image:
+    radial-gradient(48% 42% at 24% 72%, rgba(217, 78, 40, .15), transparent 72%),
+    radial-gradient(46% 42% at 78% 70%, rgba(37, 99, 235, .13), transparent 72%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 80%, transparent 100%);
+}
+:root[data-theme="dark"] .scene[data-canvas="dark"] > [data-scene-stage]::before {
+  background-image:
+    radial-gradient(48% 42% at 24% 72%, rgba(217, 78, 40, .13), transparent 72%),
+    radial-gradient(46% 42% at 78% 70%, rgba(37, 99, 235, .12), transparent 72%);
+}
+
+/* One page-wide grain layer, so texture never stops at a section edge. */
+.landing-shell::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  content: "";
+  inset: 0;
+  opacity: .025;
+  pointer-events: none;
+  position: fixed;
+  z-index: 60;
+}
+:root[data-theme="dark"] .landing-shell::after { opacity: .032; }
+
+/* Bridges sit in normal flow between scenes (never inside a sticky stage). */
+.scene-bridge {
+  display: block;
+  height: clamp(180px, 22vh, 240px);
+  /* Bleeds into the empty top and bottom padding of the neighbouring stages: a longer ramp
+     without extra dead scroll, and no hairline gap at fractional zoom. */
+  margin: -48px 0;
+  pointer-events: none;
+  position: relative;
+  z-index: 1;
+}
+.scene-bridge[data-bridge="light-to-dark"] { background: linear-gradient(to bottom, var(--bridge-stops)); }
+.scene-bridge:is([data-bridge="dark-to-light"], [data-bridge="dark-to-paper"]) { background: linear-gradient(to top, var(--bridge-stops)); }
+.scene-bridge[data-bridge="paper-to-alt"] { height: 0; margin: 0; }
+@media (max-width: 768px) { .scene-bridge { height: clamp(128px, 17vh, 168px); margin: -28px 0; } }
+/* Dark theme surfaces sit a few lightness points apart, so its bridges stay short. */
+:root[data-theme="dark"] .scene-bridge { height: clamp(40px, 6vh, 64px); margin: -1px 0; }
+@media (max-width: 768px) { :root[data-theme="dark"] .scene-bridge { height: clamp(32px, 5vh, 48px); } }
+:root[data-theme="dark"] .scene-bridge[data-bridge="light-to-dark"] { background: linear-gradient(to bottom, #111621 0%, #0e121b 32%, #0b0e16 68%, #090c12 100%); }
+:root[data-theme="dark"] .scene-bridge[data-bridge="dark-to-light"] { background: linear-gradient(to top, #111621 0%, #0e121b 32%, #0b0e16 68%, #090c12 100%); }
+:root[data-theme="dark"] .scene-bridge[data-bridge="paper-to-alt"] { background: linear-gradient(to bottom, #0c0f16 0%, #0f131c 50%, #111621 100%); height: clamp(28px, 4vh, 44px); margin: -1px 0; }
+:root[data-theme="dark"] .scene-bridge[data-bridge="dark-to-paper"] { background: linear-gradient(to bottom, #090c12 0%, #0b0e14 50%, #0c0f16 100%); }
+
+/* Sign-up and footer join the same paper, easing into a slightly deeper footer tone. */
+.landing-signup { background: var(--surface-paper); border-bottom: 0; }
+.landing-footer { background: linear-gradient(to bottom, var(--surface-paper), var(--surface-footer) 48px); }
+
+/* Header glass tinted from the same family, so it never reads as a cooler or lighter bar. */
+.landing-header {
+  background: rgba(247, 245, 240, .88);
+  border-bottom-color: rgba(17, 22, 34, .06);
+}
+:root[data-theme="dark"] .landing-header {
+  background: rgba(12, 15, 22, .88);
+  border-bottom-color: rgba(255, 255, 255, .05);
+}
+.motion-ready .landing-header.landing-header-scrolled.landing-header-on-dark {
+  background: rgba(11, 14, 20, .9);
+  border-bottom-color: rgba(255, 255, 255, .05);
+}
+:root[data-theme="dark"] .motion-ready .landing-header.landing-header-scrolled.landing-header-on-dark { background: rgba(9, 12, 18, .9); }

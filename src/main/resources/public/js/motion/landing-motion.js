@@ -79,9 +79,15 @@ export function initLandingMotion({ shell, win = window }) {
       return { element, depth: Number(element.dataset.depth) || 1, center: rect.top + scrollY + rect.height / 2 };
     });
     headerBottom = headerHeight();
+    // A dark range runs to the middle of the bridges on either side, so the header flips
+    // where the colour band is half way between light and dark.
+    const bridgeHalf = element => (element?.classList.contains("scene-bridge") ? element.getBoundingClientRect().height / 2 : 0);
     darkRanges = [...shell.querySelectorAll('[data-canvas="dark"]')].map(element => {
       const rect = element.getBoundingClientRect();
-      return { top: rect.top + scrollY, bottom: rect.bottom + scrollY };
+      return {
+        top: rect.top + scrollY - bridgeHalf(element.previousElementSibling),
+        bottom: rect.bottom + scrollY + bridgeHalf(element.nextElementSibling)
+      };
     });
     paint(scrollY);
   }
