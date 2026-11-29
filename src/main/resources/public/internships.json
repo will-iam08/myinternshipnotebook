@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:58:30.868Z",
+  "generatedAt": "2026-11-29T21:20:05.829Z",
   "source": "https://github.com/SimplifyJobs/Summer2027-Internships",
   "sources": [
     {
@@ -14,6 +14,28 @@
     }
   ],
   "listings": [
+    {
+      "company": "Water for Good",
+      "role": "Impact Assessment and Reporting Intern",
+      "location": "Bentonville, AR",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Spring 2026"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://waterforgood.bamboohr.com/careers/175/",
+      "postedAt": "2026-11-28T23:13:40.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Arkansas"
+      ]
+    },
     {
       "company": "Applied Materials",
       "role": "Data Analyst Intern",
@@ -61,6 +83,30 @@
       ],
       "regions": [
         "New York"
+      ]
+    },
+    {
+      "company": "General Dynamics Mission Systems",
+      "role": "Electrical Design Engineer-Hardware Intern",
+      "location": "Pittsfield, MA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts"
       ]
     },
     {
@@ -1062,6 +1108,31 @@
       ],
       "regions": [
         "Georgia"
+      ]
+    },
+    {
+      "company": "ManTech",
+      "role": "C++ Developer Intern",
+      "location": "Lexington Park, MD",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
+      "postedAt": "2026-11-25T23:24:00.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Maryland"
       ]
     },
     {
@@ -2403,31 +2474,6 @@
       ]
     },
     {
-      "company": "T-Mobile",
-      "role": "Software Engineer Intern",
-      "location": "Overland Park, KS",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineer-Internship_REQ381357",
-      "postedAt": "2026-11-25T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Kansas"
-      ]
-    },
-    {
       "company": "Anglian Water",
       "role": "AI and Automation Apprentice",
       "location": "Huntingdon, UK",
@@ -2642,58 +2688,6 @@
       ],
       "regions": [
         "Missouri"
-      ]
-    },
-    {
-      "company": "Signet Jewelers",
-      "role": "Software Engineer Intern - Digital Commerce",
-      "location": "Irving, TX",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703",
-      "postedAt": "2026-11-25T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Texas"
-      ]
-    },
-    {
-      "company": "Generac",
-      "role": "Consumer Experience Data Analyst Intern",
-      "location": "Pewaukee, WI",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Winter 2027",
-        "Summer 2027",
-        "Fall 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Pewaukee-WI---USA/Consumer-Experience-Data-Analyst-Intern_JR17206",
-      "postedAt": "2026-11-25T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Wisconsin"
       ]
     },
     {
@@ -3050,30 +3044,6 @@
     },
     {
       "company": "MDA Space",
-      "role": "Engineering Student Intern - PCB Design and Electronic Integration",
-      "location": "Sainte-Anne-de-Bellevue, QC, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Winter 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=72d36cf7-637b-4e91-a9d6-660f11cb8075",
-      "postedAt": "2026-11-20T23:22:24.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Quebec"
-      ]
-    },
-    {
-      "company": "MDA Space",
       "role": "Engineering Student Co-op - AI/ML Specialist",
       "location": "Richmond, BC, Canada",
       "workMode": "In-person",
@@ -3094,30 +3064,6 @@
       ],
       "regions": [
         "British Columbia"
-      ]
-    },
-    {
-      "company": "MDA Space",
-      "role": "Engineering Student Intern - Python Test Data Processing",
-      "location": "Sainte-Anne-de-Bellevue, QC, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Winter 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=67af442f-ca28-47b2-b86b-eaa3d5192fe0",
-      "postedAt": "2026-11-20T23:22:23.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Quebec"
       ]
     },
     {
@@ -3646,6 +3592,55 @@
       "experienceLevel": "Junior",
       "url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
       "postedAt": "2026-11-19T00:00:00.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "Microsoft",
+      "role": "Research Intern - Model Foundations for Knowledge & Reasoning",
+      "location": "Canada, Vancouver, BC, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "PhD"
+      ],
+      "experienceLevel": "Advanced",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075474",
+      "postedAt": "2026-11-18T23:33:49.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Other",
+        "British Columbia"
+      ]
+    },
+    {
+      "company": "Qualcomm",
+      "role": "GPU Compiler Development Intern - Interim Engineering Intern - HW",
+      "location": "Markham, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Incomplete"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446722198182",
+      "postedAt": "2026-11-18T23:09:27.000Z",
       "source": "simplify",
       "region": "Canada",
       "countries": [
