@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:18:54.349Z",
+  "generatedAt": "2026-12-06T21:19:57.380Z",
   "source": "https://github.com/SimplifyJobs/Summer2027-Internships",
   "sources": [
     {
@@ -14,6 +14,57 @@
     }
   ],
   "listings": [
+    {
+      "company": "Keyrock",
+      "role": "DeFi Quantitative Research Intern - Digital Assets Market Making",
+      "location": "London, UK, Brussels, Belgium",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Spring 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "source": "simplify",
+      "region": "International",
+      "countries": [
+        "GB",
+        "BE"
+      ],
+      "regions": [
+        "England",
+        "Brussels"
+      ]
+    },
+    {
+      "company": "Intel",
+      "role": "GPU Compiler Engineer Intern",
+      "location": "Hillsboro, OR, Folsom, CA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Master's"
+      ],
+      "experienceLevel": "Senior",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Oregon",
+        "California"
+      ]
+    },
     {
       "company": "Seven Research",
       "role": "Machine Learning Engineer Intern",
@@ -38,6 +89,30 @@
       ],
       "regions": [
         "New York"
+      ]
+    },
+    {
+      "company": "Skyworks",
+      "role": "Test Engineer Intern",
+      "location": "United States",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors",
+      "postedAt": "2026-12-05T02:12:08.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Other"
       ]
     },
     {
@@ -89,18 +164,50 @@
       ]
     },
     {
-      "company": "Preference Model",
-      "role": "Research Fellow - Alignment & Safety",
-      "location": "SF",
+      "company": "KLA",
+      "role": "Software Engineer Intern",
+      "location": "Milpitas, CA",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
         "Winter 2027",
-        "Summer 2027"
+        "Spring 2028",
+        "Summer 2028"
       ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "California"
+      ]
+    },
+    {
+      "company": "KLA",
+      "role": "Materials Science & Data Analytics R&D Intern",
+      "location": "Milpitas, CA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Winter 2027",
+        "Spring 2028",
+        "Summer 2028"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "source": "simplify",
       "region": "United States",
@@ -996,6 +1103,28 @@
       ]
     },
     {
+      "company": "Colgate-Palmolive",
+      "role": "Key Account Intern",
+      "location": "Woking, UK",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://jobs.colgate.com/job/Surrey-Key-Account-Intern-(fmd)-ENG/1455945700/?ats=successfactors",
+      "postedAt": "2026-12-04T15:47:35.000Z",
+      "source": "simplify",
+      "region": "International",
+      "countries": [
+        "GB"
+      ],
+      "regions": [
+        "Woking"
+      ]
+    },
+    {
       "company": "Integration Innovation (i3)",
       "role": "Software Engineering Intern",
       "location": "Huntsville, AL",
@@ -1849,30 +1978,6 @@
       ]
     },
     {
-      "company": "Parsons",
-      "role": "Computer Engineering Intern",
-      "location": "Remote in USA",
-      "workMode": "Remote",
-      "isCoop": false,
-      "terms": [
-        "Spring 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
-      "postedAt": "2026-12-04T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Other"
-      ]
-    },
-    {
       "company": "Littelfuse",
       "role": "Engineering Intern - Industrial Fuses",
       "location": "Champaign, IL",
@@ -2282,99 +2387,6 @@
       ],
       "regions": [
         "Georgia"
-      ]
-    },
-    {
-      "company": "Skanska",
-      "role": "Data Intern",
-      "location": "Charlotte, NC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
-      "postedAt": "2026-12-04T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "North Carolina"
-      ]
-    },
-    {
-      "company": "Snap",
-      "role": "Research Intern",
-      "location": "Bellevue, WA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
-      "postedAt": "2026-12-04T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Washington"
-      ]
-    },
-    {
-      "company": "Tencent",
-      "role": "Large Model Algorithm Researcher Intern",
-      "location": "Palo Alto, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458",
-      "postedAt": "2026-12-04T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "role": "Product Line Management Intern",
-      "location": "Santa Clara, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
-      "postedAt": "2026-12-04T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
       ]
     },
     {
