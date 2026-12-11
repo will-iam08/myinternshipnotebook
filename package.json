@@ -1,6 +1,7 @@
 {
   "name": "my-internship-notebook",
   "private": true,
+  "license": "UNLICENSED",
   "description": "Development tooling for My Internship Notebook. The app itself ships with zero dependencies.",
   "type": "module",
   "scripts": {

@@ -11,7 +11,7 @@
 [![Daily Openings](https://github.com/will-iam08/myinternshipnotebook/actions/workflows/update-internships.yml/badge.svg)](https://github.com/will-iam08/myinternshipnotebook/actions/workflows/update-internships.yml)
 [![Zero Runtime Dependencies](https://img.shields.io/badge/Dependencies-Zero%20Runtime-137333)](./package.json)
 [![Browser Extension](https://img.shields.io/badge/Extension-Chrome%20%7C%20Edge%20%7C%20Firefox%20MV3-2563eb)](./docs/guides/browser-extension.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-334155.svg)](./LICENSE)
 
 [Launch App](https://internshipnotebook.app/) · [It Can Be Your...](#it-can-be-your) · [Features](#features) · [Editions & Sync](#editions-and-sync) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Privacy](https://internshipnotebook.app/privacy.html)
 
@@ -224,8 +224,8 @@ myinternshipnotebook/
 │   ├── assets/                       # README icon, editorial showcase banner & interactive tour GIF
 │   ├── guides/                       # Product decisions, browser extension guide & Play launch checklist
 │   └── archive/                      # Superseded pre-Supabase design & onboarding notes
-├── CONTRIBUTING.md                   # Contributor workflow & design rules
-├── LICENSE                           # MIT License
+├── CONTRIBUTING.md                   # Local development & engineering rules
+├── LICENSE                           # Proprietary — All Rights Reserved
 └── .github/                          # CI workflows, issue templates & PR template
 ```
 
@@ -255,7 +255,7 @@ myinternshipnotebook/
 
 #### GitHub Pages Setup
 
-[`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) runs all Java and frontend/Playwright checks on every push and pull request, deploying `_site/` to [internshipnotebook.app](https://internshipnotebook.app/) on pushes to `main`. Before the first deploy, set **Settings -> Pages -> Build and deployment -> Source -> GitHub Actions** in your repository fork.
+[`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) runs all Java and frontend/Playwright checks on every push and pull request, deploying `_site/` to [internshipnotebook.app](https://internshipnotebook.app/) on pushes to `main`. Before the first deploy, set **Settings -> Pages -> Build and deployment -> Source -> GitHub Actions** in repository settings.
 
 </details>
 
@@ -280,12 +280,14 @@ myinternshipnotebook/
 
 ---
 
-## Contributing
+## Feedback & Issues
 
-Contributions, bug fixes, job-board parser improvements, and accessibility refinements are always welcome! Read [CONTRIBUTING.md](./CONTRIBUTING.md) and [docs/guides/product-decisions.md](./docs/guides/product-decisions.md) before opening a pull request, or browse open [Issues](https://github.com/will-iam08/myinternshipnotebook/issues).
+Bug reports and product feedback are welcome via [Issues](https://github.com/will-iam08/myinternshipnotebook/issues). For local development notes and engineering conventions, see [CONTRIBUTING.md](./CONTRIBUTING.md) and [docs/guides/product-decisions.md](./docs/guides/product-decisions.md).
 
 ---
 
 ## License
 
-Released under the [MIT License](./LICENSE).
+Copyright © 2026 William Li. **All Rights Reserved.**
+
+This repository is source-available for viewing and evaluation only. No permission is granted to copy, modify, redistribute, or reuse the source code or assets without prior written consent. See [LICENSE](./LICENSE).

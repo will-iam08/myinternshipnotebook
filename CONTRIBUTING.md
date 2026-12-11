@@ -1,6 +1,6 @@
-# Contributing to My Internship Notebook
+# Development Guide — My Internship Notebook
 
-Thanks for helping improve **My Internship Notebook**! Whether you are fixing an accessibility detail, adding support for a new job board in the clipper, improving test coverage, or extending the Java API edition, your contributions are welcome.
+This repository is proprietary and source-available for viewing and evaluation (**All Rights Reserved**; see [LICENSE](./LICENSE)). Bug reports and product feedback are welcome in [Issues](https://github.com/will-iam08/myinternshipnotebook/issues), and the local development setup and engineering rules below document how the codebase is built and verified.
 
 ---
 
@@ -77,4 +77,4 @@ Before making UI or data changes, read [docs/guides/product-decisions.md](./docs
 
 ## Community Guidelines
 
-Be respectful, practical, and welcoming so every student and contributor feels comfortable reporting bugs, proposing workflows, or submitting their first PR.
+Please keep issue reports and feedback respectful, clear, and constructive.
