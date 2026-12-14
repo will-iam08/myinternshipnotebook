@@ -13,7 +13,7 @@
 [![Browser Extension](https://img.shields.io/badge/Extension-Chrome%20%7C%20Edge%20%7C%20Firefox%20MV3-2563eb)](./docs/guides/browser-extension.md)
 [![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-334155.svg)](./LICENSE)
 
-[Launch App](https://internshipnotebook.app/) · [It Can Be Your...](#it-can-be-your) · [Features](#features) · [Editions & Sync](#editions-and-sync) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Privacy](https://internshipnotebook.app/privacy.html)
+[Launch App](https://internshipnotebook.app/) · [Sample page](#one-application-two-days-to-prepare) · [It Can Be Your...](#it-can-be-your) · [Features](#features) · [Editions & Sync](#editions-and-sync) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Privacy](https://internshipnotebook.app/privacy.html)
 
 <p>
   <a href="https://internshipnotebook.app/">
@@ -24,8 +24,8 @@
 <p>
   <sub>
     <a href="https://internshipnotebook.app/">Open the live app</a> ·
-    <a href="https://internshipnotebook.app/#/welcome">Explore the interactive demo</a> ·
-    <a href="https://internshipnotebook.app/#/build">Build your own workspace</a> ·
+    <a href="https://internshipnotebook.app/#/welcome">Watch the tour</a> ·
+    <a href="https://internshipnotebook.app/#/build">Open the builder after sign-in</a> ·
     <a href="./docs/guides/browser-extension.md">Install the Save Jobs extension</a>
   </sub>
 </p>
@@ -38,7 +38,19 @@
 
 **My Internship Notebook** is a private, installable web app and browser companion designed like a tactile paper notebook: a deep-navy cloth sidebar cover, dot-grid overview pages, index-card application columns, and ruled paper pages for notes, contacts, and next steps.
 
-Unlike bloated spreadsheets or hosted trackers that lock your search behind mandatory accounts, the public website runs with **zero runtime dependencies and zero backend**. Your records stay in your own browser storage, work cleanly offline as an installable PWA on desktop and mobile, and sync across devices only when you opt in.
+The browser edition runs without a Java server or runtime npm packages. Sign in to open your workspace. The notebook saves your applications in this browser, works offline after the app loads, and supports optional cloud sync.
+
+### One application, two days to prepare
+
+In the [sample notebook](./src/main/resources/public/js/demo.js), you’re interviewing at Harbor &amp; Co., a fictional design employer. Your portfolio review is in two days. Which project did you plan to show? The note on your application page says to walk through the campus app.
+
+<div align="center">
+  <img src="./docs/assets/portfolio-review.svg" alt="Illustrated sample page for a Product Design Intern at Harbor &amp; Co. Portfolio review in two days. Practice question: Walk me through your design process on one project." width="760" />
+</div>
+
+The review date puts it first on the [Today agenda](./src/main/resources/public/js/domain.js). The job title selects design questions, and the **Interview** stage puts a technical prompt first. Mark it **Practiced** to make room for the next question, or **Stuck** to bring it back to the top.
+
+[How questions are picked](./src/main/resources/public/js/interview.js) · [See the ranking tests](./tests/unit/interview.test.js) · [Watch the product tour](./src/main/resources/public/media/demo-tour.mp4?raw=true)
 
 ---
 
@@ -63,7 +75,7 @@ Your search does not fit a single spreadsheet template. The [3-step Workspace Bu
 | **Career switch** | Apprenticeships, returnships & portfolio case studies | 4 / week | **Keep it minimal** (Distraction-free essentials) |
 | **Just exploring** | Low-pressure role bookmarks without weekly quotas | 2 / week | Start empty, from a template, or import existing rows |
 
-Every starter page uses invented placeholder companies clearly labeled as examples so real listings never mix with demo data, and brand-new visitors can explore the full live workspace first on [`#/welcome`](https://internshipnotebook.app/#/welcome) in memory-only demo mode.
+Starter templates label fictional companies as examples. The [welcome page](https://internshipnotebook.app/#/welcome) shows the product tour to signed-out visitors. In demo mode, **Explore the demo** opens a separate copy of the sample notebook in memory.
 
 ---
 
@@ -107,7 +119,7 @@ Every starter page uses invented placeholder companies clearly labeled as exampl
    - Disabled unless the owner populates `src/main/resources/public/runtime-config.js` following [supabase/README.md](./supabase/README.md).
    - Uses plain `fetch` to Supabase Auth and PostgREST (no third-party SDK scripts).
    - **Settings -> Cloud sync** supports email/password account creation, sign-in, password-reset email request, and manual **Sync now**.
-   - **Last-write-wins whole notebook:** syncs active and recently deleted pages, notes, stage history, interview progress/notes, and compact mock-interview history without merging individual pages. Preferences, drafts, credentials, and demo data never leave the browser; raw mock-interview transcripts are never persisted.
+   - **Last-write-wins whole notebook:** syncs active and recently deleted pages, notes, stage history, interview progress/notes, and compact mock-interview history without merging individual pages. The notebook sync payload excludes preferences, drafts, credentials, and demo data. When cloud sync is configured, Supabase Auth handles sign-in separately. Raw mock-interview transcripts are never persisted.
    - **Isolation & RLS:** Row Level Security (`supabase/schema.sql`) limits access strictly to the authenticated owner's row and rejects stale concurrent writes. Sessions remain strictly in memory (reloading or session expiry prompts a clean sign-in; existing Firebase accounts are not migrated automatically - transfer via JSON backup). Keep separate OS/browser profiles on shared devices.
 2. **Private Aggregate Usage Counts (Optional):**
    - When configured ([supabase/USAGE.md](./supabase/USAGE.md)), the public site sends only a daily rotating random browser ID, an allowlisted page category, and a page-view flag to a write-only Supabase RPC - never notebook entries, account IDs, titles, URLs, or searches.
@@ -134,7 +146,7 @@ The script deduplicates identical postings (company + title + work term), retain
 
 ### Option 1: Launch & Install the Live Web App (Fastest)
 1. Open **[internshipnotebook.app](https://internshipnotebook.app/)** in your browser.
-2. Click **Explore the demo** on `#/welcome` or **Build my notebook** (`#/build`) to configure your workspace.
+2. Choose **See How It Works** for a preview, or **Create Account** / **Sign In** to open **Today**. Press `N` to add a role, or open the [workspace builder](https://internshipnotebook.app/#/build) after sign-in.
 3. Install as an offline-capable app:
    - **Chrome / Edge:** Click the **Install** icon in the address bar.
    - **macOS Safari:** **File -> Add to Dock**.

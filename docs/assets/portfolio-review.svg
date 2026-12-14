@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="302" viewBox="0 0 820 302" role="img" aria-labelledby="title desc">
+  <title id="title">Harbor &amp; Co. interview notebook</title>
+  <desc id="desc">A fictional Product Design Intern application has a portfolio review in two days. Its first practice question asks the applicant to walk through their design process on one project.</desc>
+  <defs>
+    <linearGradient id="paper">
+      <stop stop-color="#fffdf5"/><stop offset=".44" stop-color="#faf7ec"/><stop offset=".5" stop-color="#e2dccc"/><stop offset=".56" stop-color="#fcf9f0"/><stop offset="1" stop-color="#fffdf6"/>
+    </linearGradient>
+    <linearGradient id="wire" x2="0" y2="1">
+      <stop stop-color="#202f48"/><stop offset=".3" stop-color="#72829a"/><stop offset=".62" stop-color="#22334f"/><stop offset="1" stop-color="#101b2b"/>
+    </linearGradient>
+    <g id="ring">
+      <circle cx="395" r="6.5" fill="#111d31"/><circle cx="425" r="6.5" fill="#111d31"/>
+      <rect x="393" y="-4" width="34" height="8" rx="4" fill="url(#wire)"/>
+    </g>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="18" height="18">
+      <circle cx="9" cy="9" r=".95" fill="#c7c0b1" opacity=".56"/>
+    </pattern>
+  </defs>
+  <rect width="820" height="302" rx="20" fill="#13243c"/>
+  <rect x="15" y="18" width="790" height="272" rx="11" fill="#c8bcaa"/>
+  <rect x="15" y="14" width="790" height="272" rx="11" fill="url(#paper)"/>
+  <rect x="19" y="19" width="362" height="260" rx="9" fill="url(#dots)"/>
+  <path d="M410 14V286" stroke="#afa995"/>
+  <use href="#ring" y="43"/><use href="#ring" y="79"/><use href="#ring" y="115"/>
+  <use href="#ring" y="151"/><use href="#ring" y="187"/><use href="#ring" y="223"/><use href="#ring" y="259"/>
+  <path d="M726 14h30v52l-15-9-15 9z" fill="#b33b18"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" fill="#15253b">
+    <g font-size="15" font-weight="700" letter-spacing="2.2">
+      <text x="51" y="62" fill="#a23317">03 / INTERVIEW</text>
+      <text x="457" y="62" fill="#156551">PRACTICE NEXT</text>
+    </g>
+    <text x="49" y="119" font-family="Georgia, 'Times New Roman', serif" font-size="43" font-weight="bold">Harbor &amp; Co.</text>
+    <text x="51" y="153" font-size="22">Product Design Intern</text>
+    <path d="M51 180H350" stroke="#d3ccbd" stroke-width="1.5"/>
+    <g fill="none" stroke="#a23317" stroke-width="2.4" stroke-linecap="round">
+      <rect x="52" y="210" width="32" height="30" rx="5"/><path d="M52 220h32M60 206v8m16-8v8"/>
+      <path d="M63 230l4 4 7-8"/>
+    </g>
+    <text x="100" y="220" font-size="20" font-weight="600">Portfolio review</text>
+    <text x="100" y="246" font-size="18" fill="#575f66">In two days</text>
+    <g stroke="#d6dcd8"><path d="M456 128H775M456 167H775M456 206H775M456 245H775"/></g>
+    <path d="M457 181L647 179L650 201L454 203Z" fill="#ffe096" opacity=".78"/>
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="29" font-style="italic">
+      <text x="457" y="120">Walk me through</text>
+      <text x="457" y="159">your design process</text>
+      <text x="457" y="198">on one project.</text>
+    </g>
+  </g>
+</svg>
