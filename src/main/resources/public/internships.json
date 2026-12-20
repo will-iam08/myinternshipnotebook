@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:40:06.152Z",
+  "generatedAt": "2026-12-20T17:49:09.321Z",
   "source": "https://github.com/SimplifyJobs/Summer2027-Internships",
   "sources": [
     {
@@ -14,6 +14,57 @@
     }
   ],
   "listings": [
+    {
+      "company": "iA Financial Group",
+      "role": "Investment Data Management and Governance Analyst Student Intern",
+      "location": "Montreal, QC, Canada, Québec City, QC, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509",
+      "postedAt": "2026-12-20T00:00:00.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Quebec"
+      ]
+    },
+    {
+      "company": "Astera Labs",
+      "role": "Signal Integrity Engineer Intern",
+      "location": "San Jose, CA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Fall 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005",
+      "postedAt": "2026-12-19T19:52:15.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "California"
+      ]
+    },
     {
       "company": "Exowatt",
       "role": "Physical Systems & AI Intern - Austin",
@@ -232,31 +283,6 @@
       ],
       "regions": [
         "New York"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "role": "Software Engineer Full Stack / Backend 1 Intern",
-      "location": "San Jose, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Associate's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://careers.cisco.com/global/en/job/2025924",
-      "postedAt": "2026-12-18T23:32:13.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
       ]
     },
     {
@@ -1948,6 +1974,28 @@
       ]
     },
     {
+      "company": "Eaton",
+      "role": "Software Engineering Intern (Summer 2027)",
+      "location": "Burlington, ON",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "",
+      "url": "https://eaton.eightfold.ai/careers/job/687240420337",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "source": "canadian-tech-internships",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
       "company": "Proofpoint",
       "role": "AI Engineer Intern",
       "location": "Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois",
@@ -2576,30 +2624,6 @@
       ]
     },
     {
-      "company": "Intel",
-      "role": "High Speed SerDes Logic Design Intern",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103",
-      "postedAt": "2026-12-17T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
       "company": "McGill University",
       "role": "Back-End Research Assistant Intern",
       "location": "Québec City, QC, Canada",
@@ -2826,30 +2850,6 @@
       "degrees": [],
       "experienceLevel": "Junior",
       "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Intel",
-      "role": "High Speed Serdes Post-Silicon Validation PEY Intern",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125",
       "postedAt": "2026-12-16T00:00:00.000Z",
       "source": "simplify",
       "region": "Canada",
