@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:33:04.968Z",
+  "generatedAt": "2026-12-25T19:20:39.857Z",
   "source": "https://github.com/SimplifyJobs/Summer2027-Internships",
   "sources": [
     {
@@ -15,193 +15,42 @@
   ],
   "listings": [
     {
-      "company": "Microsoft",
-      "role": "Research Intern - Robotics and Control",
-      "location": "Cambridge, UK",
+      "company": "ConnectPrep",
+      "role": "Data Analyst Intern",
+      "location": "Washington",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
         "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://apply.workable.com/connectprep/j/620BFD5091/apply",
+      "postedAt": "2026-12-25T17:30:08.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Washington"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Research Intern - Machine Learning for Power Systems",
+      "location": "Remote in USA",
+      "workMode": "Remote",
+      "isCoop": false,
+      "terms": [
+        "Spring 2027"
       ],
       "degrees": [
         "PhD"
       ],
       "experienceLevel": "Advanced",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
-      "postedAt": "2026-12-24T15:53:25.000Z",
-      "source": "simplify",
-      "region": "International",
-      "countries": [
-        "GB"
-      ],
-      "regions": [
-        "England"
-      ]
-    },
-    {
-      "company": "Evolve Technology",
-      "role": "Applied Scientist Intern - CV & Sensor Fusion",
-      "location": "Waltham, MA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
-      "postedAt": "2026-12-24T15:31:16.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Massachusetts"
-      ]
-    },
-    {
-      "company": "Summit Credit Union",
-      "role": "Software/Application Engineer Intern",
-      "location": "Cottage Grove, WI",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
-      "postedAt": "2026-12-24T15:21:21.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Wisconsin"
-      ]
-    },
-    {
-      "company": "Summit Credit Union",
-      "role": "Data Analyst Intern",
-      "location": "Cottage Grove, WI",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
-      "postedAt": "2026-12-24T15:21:21.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Wisconsin"
-      ]
-    },
-    {
-      "company": "Cummins",
-      "role": "Electronic Systems Co-op",
-      "location": "Columbus, IN",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383",
-      "postedAt": "2026-12-24T11:17:03.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Indiana"
-      ]
-    },
-    {
-      "company": "Consumers Credit Union",
-      "role": "Product Management Intern",
-      "location": "Lake Forest, IL",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22",
-      "postedAt": "2026-12-24T02:08:38.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Illinois"
-      ]
-    },
-    {
-      "company": "Consumers Credit Union",
-      "role": "Enterprise Data Solutions Intern",
-      "location": "Lake Forest, IL",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
-      "postedAt": "2026-12-24T02:08:38.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Illinois"
-      ]
-    },
-    {
-      "company": "CLO Virtual Fashion",
-      "role": "R&D Intern",
-      "location": "United States",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply",
-      "postedAt": "2026-12-24T02:03:52.000Z",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+      "postedAt": "2026-12-25T16:33:51.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
@@ -212,21 +61,219 @@
       ]
     },
     {
-      "company": "Intuitive Surgical",
-      "role": "AI Research Intern",
-      "location": "Sunnyvale, CA",
+      "company": "Investment Company Institute",
+      "role": "Software Development & CRM Engineer Intern",
+      "location": "Washington, DC",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
-        "Winter 2026"
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+      "postedAt": "2026-12-25T16:13:39.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Washington",
+        "District of Columbia"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Scientific ML for Fluid Dynamics Simulations Intern",
+      "location": "Remote in USA, Princeton, NJ",
+      "workMode": "Remote",
+      "isCoop": false,
+      "terms": [
+        "N/A"
       ],
       "degrees": [
         "Master's",
         "PhD"
       ],
       "experienceLevel": "Senior",
-      "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019",
-      "postedAt": "2026-12-24T00:34:05.000Z",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+      "postedAt": "2026-12-25T16:09:58.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Other",
+        "New Jersey"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "System Simulation and AI-driven Design Engineer Intern",
+      "location": "Remote in USA, Princeton, NJ",
+      "workMode": "Remote",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+      "postedAt": "2026-12-25T16:09:58.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Other",
+        "New Jersey"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Software Engineer Intern - Strategic Student Program",
+      "location": "Altrincham, UK",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531076",
+      "postedAt": "2026-12-25T16:07:54.000Z",
+      "source": "simplify",
+      "region": "International",
+      "countries": [
+        "GB"
+      ],
+      "regions": [
+        "Altrincham"
+      ]
+    },
+    {
+      "company": "Great West Casualty Company",
+      "role": "Systems Developer Intern - IT",
+      "location": "Iowa, South Dakota, Minnesota, Nebraska, South Sioux City, NE",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106",
+      "postedAt": "2026-12-25T16:07:01.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Iowa",
+        "South Dakota",
+        "Minnesota",
+        "Nebraska"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Software Developer Intern",
+      "location": "Burlington, MA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804",
+      "postedAt": "2026-12-25T15:59:35.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Software Development Intern - Lifecycle Collaboration Software",
+      "location": "Troy, MI, Livonia, MI",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
+      "postedAt": "2026-12-25T15:59:34.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Michigan"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Software Development Intern - EDA",
+      "location": "Burlington, MA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926",
+      "postedAt": "2026-12-25T15:55:24.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Physical Design & Product Engineering Intern - EDA",
+      "location": "Santa Clara, CA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573",
+      "postedAt": "2026-12-25T15:55:24.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
@@ -237,9 +284,1664 @@
       ]
     },
     {
-      "company": "Guardant Health",
-      "role": "Performance Analytics Intern",
-      "location": "Palo Alto, CA",
+      "company": "Siemens",
+      "role": "3D Tech Intern",
+      "location": "Huntsville, AL",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
+      "postedAt": "2026-12-25T15:51:21.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Alabama"
+      ]
+    },
+    {
+      "company": "Ipsos",
+      "role": "Research Analyst Co-op - Channel Performance",
+      "location": "Toronto, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335",
+      "postedAt": "2026-12-25T15:50:01.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+      "location": "Remote in USA",
+      "workMode": "Remote",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+      "postedAt": "2026-12-25T15:49:17.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Other"
+      ]
+    },
+    {
+      "company": "McLaren",
+      "role": "Data Engineering Industrial Placement Intern",
+      "location": "Woking, UK",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://mclaren.avature.net/careers/JobDetail/59976",
+      "postedAt": "2026-12-25T15:49:14.000Z",
+      "source": "simplify",
+      "region": "International",
+      "countries": [
+        "GB"
+      ],
+      "regions": [
+        "Woking"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Software Development Intern - Simulation and Test Solutions",
+      "location": "Remote in USA",
+      "workMode": "Remote",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
+      "postedAt": "2026-12-25T15:47:02.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Other"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "AI Software Developer Intern - T&I",
+      "location": "Mason, OH",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+      "postedAt": "2026-12-25T15:47:01.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Ohio"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Software Engineer Intern - Product Engineering Software",
+      "location": "Costa Mesa, CA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
+      "postedAt": "2026-12-25T15:47:00.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "California"
+      ]
+    },
+    {
+      "company": "Shape Corp",
+      "role": "Digital Transformation Engineer Intern",
+      "location": "Grand Haven, MI",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900",
+      "postedAt": "2026-12-25T15:44:40.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Michigan"
+      ]
+    },
+    {
+      "company": "Shape Corp",
+      "role": "Computer Science Engineer Intern",
+      "location": "Grand Haven, MI",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500",
+      "postedAt": "2026-12-25T15:44:40.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Michigan"
+      ]
+    },
+    {
+      "company": "Hendrickson",
+      "role": "Machine Learning Co-op",
+      "location": "Canton, OH",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106",
+      "postedAt": "2026-12-25T15:43:09.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Ohio"
+      ]
+    },
+    {
+      "company": "Hendrickson",
+      "role": "Machine Learning Co-op",
+      "location": "Canton, OH",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "Fall 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001228579406",
+      "postedAt": "2026-12-25T15:43:07.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Ohio"
+      ]
+    },
+    {
+      "company": "Hendrickson",
+      "role": "Machine Learning Co-op - Spring 2027",
+      "location": "Canton, OH",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "Spring 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406",
+      "postedAt": "2026-12-25T15:43:07.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Ohio"
+      ]
+    },
+    {
+      "company": "Hendrickson",
+      "role": "Artificial Intelligence Engineering Intern Co-op",
+      "location": "Woodridge, IL",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906",
+      "postedAt": "2026-12-25T15:43:06.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Illinois"
+      ]
+    },
+    {
+      "company": "Hendrickson",
+      "role": "Marketing Data Analytics Intern",
+      "location": "Canton, OH",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Spring 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506",
+      "postedAt": "2026-12-25T15:43:06.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Ohio"
+      ]
+    },
+    {
+      "company": "PennEngineering",
+      "role": "AI & Data Intern",
+      "location": "Danboro, PA, United States",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406",
+      "postedAt": "2026-12-25T15:43:05.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Pennsylvania"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "AI-Native Hardware-Software Co-design Research Intern",
+      "location": "San Jose, CA, Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Senior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+      "postedAt": "2026-12-25T15:43:02.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "California",
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Hardware and Systems Developer Intern",
+      "location": "Austin, TX",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110",
+      "postedAt": "2026-12-25T15:43:01.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Data Scientist Intern",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+      "postedAt": "2026-12-25T15:43:01.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Product Manager Co-op",
+      "location": "Austin, TX, San Jose, CA, Durham, NC, Lowell, MA",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "Spring 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508",
+      "postedAt": "2026-12-25T15:42:58.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas",
+        "California",
+        "North Carolina",
+        "Massachusetts"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Infrastructure Lab Technician Apprentice",
+      "location": "Poughkeepsie, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Associate's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142060",
+      "postedAt": "2026-12-25T15:42:55.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Power Firmware Developer Intern",
+      "location": "Austin, TX, Rochester, MN",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788",
+      "postedAt": "2026-12-25T15:42:53.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas",
+        "Minnesota"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Applied AI Specialist Intern - Front-End Development",
+      "location": "Bedford, NS, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Winter 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
+      "postedAt": "2026-12-25T15:42:50.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Nova Scotia"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Application Developer Intern - Contact Centre Solutions",
+      "location": "Bedford, NS, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
+      "postedAt": "2026-12-25T15:42:49.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Nova Scotia"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
+      "location": "Detroit, MI, Wilsonville, OR",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
+      "postedAt": "2026-12-25T15:42:49.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Michigan",
+        "Oregon"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Data Engineer Intern - Data Services",
+      "location": "Baton Rouge, LA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
+      "postedAt": "2026-12-25T15:42:46.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Louisiana"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Electronics Engineering Technician Apprentice - Thermal",
+      "location": "Hopewell Junction, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140400",
+      "postedAt": "2026-12-25T15:42:45.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "AI Foundations Research Co-op",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632",
+      "postedAt": "2026-12-25T15:42:44.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Control Systems FPGA Developer Intern",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Senior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140",
+      "postedAt": "2026-12-25T15:42:43.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Digital Product and Delivery Consultant Intern",
+      "location": "Toronto, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361",
+      "postedAt": "2026-12-25T15:42:41.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Control Distributed Runtime Intern",
+      "location": "Cambridge, MA, Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
+      "postedAt": "2026-12-25T15:42:40.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts",
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Application Developer Intern",
+      "location": "Buffalo, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797",
+      "postedAt": "2026-12-25T15:42:37.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "AI Software Engineer Intern",
+      "location": "San Jose, CA, Durham, NC, NYC, Poughkeepsie, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+      "postedAt": "2026-12-25T15:42:33.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "California",
+        "North Carolina",
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Data Services Developer Intern",
+      "location": "Toronto, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Spring 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465",
+      "postedAt": "2026-12-25T15:42:31.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "AI Foundations Research Intern - Software Engineer",
+      "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+      "postedAt": "2026-12-25T15:42:30.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts",
+        "California",
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Product Manager Intern",
+      "location": "Austin, TX, San Jose, CA, Durham, NC, Lowell, MA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509",
+      "postedAt": "2026-12-25T15:42:25.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas",
+        "California",
+        "North Carolina",
+        "Massachusetts"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Algorithms and Quantum Machine Learning Intern",
+      "location": "Chicago, IL",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433",
+      "postedAt": "2026-12-25T15:42:22.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Illinois"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Hardware Test Engineer Intern",
+      "location": "Poughkeepsie, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130",
+      "postedAt": "2026-12-25T15:42:21.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Error Correction Theory Intern",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910",
+      "postedAt": "2026-12-25T15:42:18.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Hardware Developer Intern - Supply Chain",
+      "location": "Rochester, NY, Poughkeepsie, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135",
+      "postedAt": "2026-12-25T15:42:12.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Application Developer Intern - Oracle",
+      "location": "Baton Rouge, LA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815",
+      "postedAt": "2026-12-25T15:42:12.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Louisiana"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Microsoft Agentic AI Engineer Intern",
+      "location": "Toronto, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+      "postedAt": "2026-12-25T15:42:11.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Research Intern - Superconducting Circuit Design for Quantum Computing",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129",
+      "postedAt": "2026-12-25T15:42:09.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "AI Native Systems Research Scientist Intern",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Winter 2027"
+      ],
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Senior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423",
+      "postedAt": "2026-12-25T15:42:08.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Intern Applied AI Specialist - Cloud Full Stack Development",
+      "location": "Bedford, NS, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
+      "postedAt": "2026-12-25T15:42:07.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Nova Scotia"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Data Engineer Intern - AI & Analytics",
+      "location": "Baton Rouge, LA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818",
+      "postedAt": "2026-12-25T15:42:01.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Louisiana"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Customer Experience Developer Intern",
+      "location": "Toronto, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
+      "postedAt": "2026-12-25T15:41:59.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Back End Developer Intern",
+      "location": "Poughkeepsie, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095",
+      "postedAt": "2026-12-25T15:41:56.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Digital & Technology Solutions Apprentice",
+      "location": "Leicester, UK",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140065",
+      "postedAt": "2026-12-25T15:41:54.000Z",
+      "source": "simplify",
+      "region": "International",
+      "countries": [
+        "GB"
+      ],
+      "regions": [
+        "Leicester"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Hardware EDA & Circuit Design Intern",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901",
+      "postedAt": "2026-12-25T15:41:50.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "AI Foundations Research Intern - Research Scientist",
+      "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+      "postedAt": "2026-12-25T15:41:50.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts",
+        "California",
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Data Services Consultant Intern",
+      "location": "Toronto, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574",
+      "postedAt": "2026-12-25T15:41:49.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Back End Developer Intern",
+      "location": "Poughkeepsie, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
+      "postedAt": "2026-12-25T15:41:49.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Hardware Developer Intern",
+      "location": "Austin, TX",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094",
+      "postedAt": "2026-12-25T15:41:44.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Hardware Intern - Advanced Solder Processes",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134618",
+      "postedAt": "2026-12-25T15:41:44.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Software Developer Intern",
+      "location": "Austin, TX, San Jose, CA, Durham, NC, Lowell, MA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497",
+      "postedAt": "2026-12-25T15:41:37.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas",
+        "California",
+        "North Carolina",
+        "Massachusetts"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Federal Software Engineer Intern - Software Engineering",
+      "location": "Ottawa, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
+      "postedAt": "2026-12-25T15:41:36.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "AI & Automation Data Scientist Intern",
+      "location": "Toronto, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509",
+      "postedAt": "2026-12-25T15:41:18.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Application Modernization Developer Intern",
+      "location": "Montreal, QC, Canada, Toronto, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
+      "postedAt": "2026-12-25T15:41:10.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Quebec",
+        "Ontario"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Printed Circuit Board Technician Apprentice",
+      "location": "Austin, TX",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141710",
+      "postedAt": "2026-12-25T15:41:01.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Data Analyst Intern",
+      "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Senior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431",
+      "postedAt": "2026-12-25T15:40:59.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts",
+        "California",
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Product Management Intern",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426",
+      "postedAt": "2026-12-25T15:40:58.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Quantum Performance and Demonstrations Intern",
+      "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Senior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798",
+      "postedAt": "2026-12-25T15:40:14.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts",
+        "California",
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Research Intern - AI and Quantum Algorithms for Optimization",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Winter 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434",
+      "postedAt": "2026-12-25T15:40:07.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "IBM",
+      "role": "Microarchitecture / Software Intern - AI Accelerators Research",
+      "location": "Yorktown Heights, NY",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416",
+      "postedAt": "2026-12-25T15:40:01.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "New York"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Software Developer Intern - Lifecycle Collaboration Software",
+      "location": "Mason, OH",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
+      "postedAt": "2026-12-25T15:36:35.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Ohio"
+      ]
+    },
+    {
+      "company": "Siemens",
+      "role": "Software Development Intern - LCS",
+      "location": "Mason, OH",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187",
+      "postedAt": "2026-12-25T15:36:35.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Ohio"
+      ]
+    },
+    {
+      "company": "Association of Universities for Research in Astronomy",
+      "role": "Post Bachelors Intern - Nggong",
+      "location": "Boulder, CO",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027",
+        "Fall 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://recruiting2.ultipro.com/SPA1004AURA/JobBoard/57b96f30-6a4b-42cc-8f73-d417a17b54e9/OpportunityDetail?opportunityId=8f854687-a620-4411-bc5e-f6f670f61af3",
+      "postedAt": "2026-12-25T15:36:07.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Colorado"
+      ]
+    },
+    {
+      "company": "Southern First Bank",
+      "role": "Information Technology Intern",
+      "location": "Greenville, SC",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783",
+      "postedAt": "2026-12-25T15:33:55.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "South Carolina"
+      ]
+    },
+    {
+      "company": "Southern First Bank",
+      "role": "Development/Programming Intern",
+      "location": "Greenville, SC",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321",
+      "postedAt": "2026-12-25T15:33:55.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "South Carolina"
+      ]
+    },
+    {
+      "company": "iA",
+      "role": "Product Management Intern",
+      "location": "Binghamton, NY",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
@@ -251,46 +1953,69 @@
         "MBA"
       ],
       "experienceLevel": "Intermediate",
-      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1",
+      "postedAt": "2026-12-25T15:29:43.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
         "US"
       ],
       "regions": [
-        "California"
+        "New York"
       ]
     },
     {
-      "company": "Guardant Health",
-      "role": "Software AI Intern",
-      "location": "Palo Alto, CA",
+      "company": "iA",
+      "role": "Software Development Engineer Intern",
+      "location": "Binghamton, NY",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
         "Summer 2027"
       ],
       "degrees": [
-        "Bachelor's",
-        "Master's"
+        "Bachelor's"
       ],
-      "experienceLevel": "Intermediate",
-      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "experienceLevel": "Junior",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1",
+      "postedAt": "2026-12-25T15:29:42.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
         "US"
       ],
       "regions": [
-        "California"
+        "New York"
       ]
     },
     {
-      "company": "Guardant Health",
-      "role": "Web Applications Intern",
-      "location": "Palo Alto, CA",
+      "company": "iA",
+      "role": "Software Data Engineer Intern",
+      "location": "Indianapolis, IN",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1",
+      "postedAt": "2026-12-25T15:29:42.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Indiana"
+      ]
+    },
+    {
+      "company": "iA",
+      "role": "Data Analyst Intern",
+      "location": "Binghamton, NY",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
@@ -298,146 +2023,214 @@
       ],
       "degrees": [],
       "experienceLevel": "Junior",
-      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1",
+      "postedAt": "2026-12-25T15:29:42.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
         "US"
       ],
       "regions": [
-        "California"
+        "New York"
       ]
     },
     {
-      "company": "Guardant Health",
-      "role": "Software Engineer Intern",
-      "location": "Palo Alto, CA",
+      "company": "LG Energy Solution Vertech",
+      "role": "Data Science Co-op",
+      "location": "Westborough, MA",
       "workMode": "In-person",
-      "isCoop": false,
+      "isCoop": true,
       "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
-      "postedAt": "2026-12-24T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Guardant Health",
-      "role": "Machine Learning Intern",
-      "location": "Palo Alto, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
+        "N/A"
       ],
       "degrees": [
         "Master's",
         "PhD"
       ],
       "experienceLevel": "Senior",
-      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1",
+      "postedAt": "2026-12-25T15:18:04.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
         "US"
       ],
       "regions": [
-        "California"
+        "Massachusetts"
       ]
     },
     {
-      "company": "Guardant Health",
-      "role": "AI/Data Science Intern",
-      "location": "Palo Alto, CA",
+      "company": "LG Energy Solution Vertech",
+      "role": "BESS Analyst Co-op",
+      "location": "Westborough, MA",
       "workMode": "In-person",
-      "isCoop": false,
+      "isCoop": true,
       "terms": [
-        "Summer 2027"
+        "N/A"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1",
+      "postedAt": "2026-12-25T15:18:04.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts"
+      ]
+    },
+    {
+      "company": "LG Energy Solution Vertech",
+      "role": "Fleet Performance Co-op",
+      "location": "Westborough, MA",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "N/A"
       ],
       "degrees": [
         "Bachelor's",
-        "Master's",
-        "PhD"
+        "Master's"
       ],
       "experienceLevel": "Intermediate",
-      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1",
+      "postedAt": "2026-12-25T15:18:04.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
         "US"
       ],
       "regions": [
-        "California"
+        "Massachusetts"
       ]
     },
     {
-      "company": "GSMA",
-      "role": "Research Associate Intern - 6G & AI Systems",
-      "location": "London, UK",
+      "company": "LG Energy Solution Vertech",
+      "role": "Data Quality Co-op",
+      "location": "Westborough, MA",
       "workMode": "In-person",
-      "isCoop": false,
+      "isCoop": true,
       "terms": [
-        "Fall 2027"
+        "N/A"
       ],
       "degrees": [
-        "PhD"
+        "Bachelor's"
       ],
-      "experienceLevel": "Advanced",
-      "url": "https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "experienceLevel": "Junior",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1",
+      "postedAt": "2026-12-25T15:18:03.000Z",
       "source": "simplify",
-      "region": "International",
+      "region": "United States",
       "countries": [
-        "GB"
+        "US"
       ],
       "regions": [
-        "England"
+        "Massachusetts"
       ]
     },
     {
-      "company": "Genentech",
-      "role": "Summer Intern - Functional Genomics, Automation",
-      "location": "South SF",
+      "company": "LG Energy Solution Vertech",
+      "role": "Product Management Co-op",
+      "location": "Westborough, MA",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Master's",
+        "MBA"
+      ],
+      "experienceLevel": "Senior",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1",
+      "postedAt": "2026-12-25T15:18:02.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts"
+      ]
+    },
+    {
+      "company": "LG Energy Solution Vertech",
+      "role": "Product Analyst Co-op",
+      "location": "Westborough, MA",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1",
+      "postedAt": "2026-12-25T15:18:02.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Massachusetts"
+      ]
+    },
+    {
+      "company": "Ruan",
+      "role": "Application Development Intern",
+      "location": "Des Moines, IA",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
         "Summer 2027"
       ],
-      "degrees": [
-        "PhD"
-      ],
-      "experienceLevel": "Advanced",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
+      "postedAt": "2026-12-25T15:15:12.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
         "US"
       ],
       "regions": [
-        "Other",
-        "California"
+        "Iowa"
       ]
     },
     {
-      "company": "S&P Global",
-      "role": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
-      "location": "London, UK",
+      "company": "Halff",
+      "role": "GIS Intern - Infrastructure Management & Data Analytics",
+      "location": "Austin, TX",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088",
+      "postedAt": "2026-12-25T15:13:28.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas"
+      ]
+    },
+    {
+      "company": "Brady",
+      "role": "Embedded Firmware Engineer Intern",
+      "location": "Lexington, KY",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
@@ -448,21 +2241,21 @@
         "Master's"
       ],
       "experienceLevel": "Intermediate",
-      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
-      "postedAt": "2026-12-24T00:00:00.000Z",
+      "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
+      "postedAt": "2026-12-25T15:10:55.000Z",
       "source": "simplify",
-      "region": "International",
+      "region": "United States",
       "countries": [
-        "GB"
+        "US"
       ],
       "regions": [
-        "England"
+        "Kentucky"
       ]
     },
     {
-      "company": "Vallourec",
-      "role": "Business Development Data & Analytics Intern",
-      "location": "Houston, TX",
+      "company": "Brady",
+      "role": "Software Development Intern",
+      "location": "Milwaukee, WI",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
@@ -472,45 +2265,21 @@
         "Bachelor's"
       ],
       "experienceLevel": "Junior",
-      "url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=5cea6a83-65fd-415d-b9da-adfb5867aaca",
-      "postedAt": "2026-12-23T23:52:30.000Z",
+      "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506",
+      "postedAt": "2026-12-25T15:10:49.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
         "US"
       ],
       "regions": [
-        "Texas"
+        "Wisconsin"
       ]
     },
     {
-      "company": "Vallourec",
-      "role": "Data Analyst Intern",
-      "location": "Houston, TX",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b",
-      "postedAt": "2026-12-23T23:52:30.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Texas"
-      ]
-    },
-    {
-      "company": "Cincinnati Financial",
-      "role": "Data Science Intern",
-      "location": "Fairfield, OH",
+      "company": "Brady",
+      "role": "Software Development Intern",
+      "location": "Milwaukee, WI",
       "workMode": "In-person",
       "isCoop": false,
       "terms": [
@@ -520,15 +2289,296 @@
         "Bachelor's"
       ],
       "experienceLevel": "Junior",
-      "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
-      "postedAt": "2026-12-23T23:44:35.000Z",
+      "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800",
+      "postedAt": "2026-12-25T15:10:48.000Z",
       "source": "simplify",
       "region": "United States",
       "countries": [
         "US"
       ],
       "regions": [
-        "Ohio"
+        "Wisconsin"
+      ]
+    },
+    {
+      "company": "Brady",
+      "role": "Firmware Engineer Intern",
+      "location": "Milwaukee, WI",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400",
+      "postedAt": "2026-12-25T15:10:48.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Wisconsin"
+      ]
+    },
+    {
+      "company": "Intuitive Machines",
+      "role": "Flight Software Intern",
+      "location": "Houston, TX",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295",
+      "postedAt": "2026-12-25T15:04:47.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Texas"
+      ]
+    },
+    {
+      "company": "TowneBank",
+      "role": "Summer Intern - Data",
+      "location": "Raleigh, NC, Norfolk, VA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0",
+      "postedAt": "2026-12-25T15:04:12.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "North Carolina",
+        "Virginia"
+      ]
+    },
+    {
+      "company": "TowneBank",
+      "role": "Customer Information Systems Intern - Multiple Teams",
+      "location": "Suffolk, VA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc",
+      "postedAt": "2026-12-25T15:04:11.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Virginia"
+      ]
+    },
+    {
+      "company": "TowneBank",
+      "role": "Enterprise Stress Testing Intern",
+      "location": "Suffolk, VA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423",
+      "postedAt": "2026-12-25T15:04:11.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Virginia"
+      ]
+    },
+    {
+      "company": "Plexus",
+      "role": "Software Engineer Intern - Summer 2027",
+      "location": "Neenah, WI",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+      "postedAt": "2026-12-25T14:45:53.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Wisconsin"
+      ]
+    },
+    {
+      "company": "Kent Worldwide",
+      "role": "Marketing Analyst Intern",
+      "location": "Muscatine, IA",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://recruiting2.ultipro.com/KEN1011KENT/JobBoard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/OpportunityDetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71",
+      "postedAt": "2026-12-25T11:19:57.000Z",
+      "source": "simplify",
+      "region": "United States",
+      "countries": [
+        "US"
+      ],
+      "regions": [
+        "Iowa"
+      ]
+    },
+    {
+      "company": "Township of Springwater",
+      "role": "Student – Information Technology/GIS Intern",
+      "location": "Minesing, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
+      "postedAt": "2026-12-25T11:17:49.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "Co-operators",
+      "role": "Full-Stack Developer Co-op",
+      "location": "Kitchener, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": true,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "experienceLevel": "Intermediate",
+      "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
+      "postedAt": "2026-12-25T10:58:29.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
+      ]
+    },
+    {
+      "company": "Amii",
+      "role": "Machine Learning Resident",
+      "location": "Calgary, AB, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "N/A"
+      ],
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "experienceLevel": "Senior",
+      "url": "https://amii.bamboohr.com/careers/266/",
+      "postedAt": "2026-12-25T00:08:34.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Alberta"
+      ]
+    },
+    {
+      "company": "Type One Energy",
+      "role": "Computational Physicist Intern",
+      "location": "Vancouver, BC, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Summer 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
+      "postedAt": "2026-12-24T23:50:58.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "British Columbia"
+      ]
+    },
+    {
+      "company": "SOTI",
+      "role": "Software Developer Intern - Devops",
+      "location": "Mississauga, ON, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Spring 2027"
+      ],
+      "degrees": [],
+      "experienceLevel": "Junior",
+      "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Ontario"
       ]
     },
     {
@@ -556,127 +2606,6 @@
       ]
     },
     {
-      "company": "Metropolitan Transportation Authority",
-      "role": "Ridership Analysis Modeling Intern",
-      "location": "NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false",
-      "postedAt": "2026-12-23T23:34:48.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
-      "company": "Evolve Technology",
-      "role": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
-      "location": "Waltham, MA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
-      "postedAt": "2026-12-23T23:17:23.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Massachusetts"
-      ]
-    },
-    {
-      "company": "KIPP DC",
-      "role": "Data Analyst Intern",
-      "location": "Washington, DC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
-      "postedAt": "2026-12-23T23:05:58.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Washington",
-        "District of Columbia"
-      ]
-    },
-    {
-      "company": "OceanX",
-      "role": "Data & AI Intern",
-      "location": "NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
-      "postedAt": "2026-12-23T21:28:54.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
-      "company": "OceanX",
-      "role": "Ocean Data Applications Intern",
-      "location": "NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004",
-      "postedAt": "2026-12-23T21:26:52.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
       "company": "Connor, Clark & Lunn Financial Group",
       "role": "Investment Data Architecture Intern",
       "location": "Vancouver, BC, Canada",
@@ -698,464 +2627,6 @@
       ],
       "regions": [
         "British Columbia"
-      ]
-    },
-    {
-      "company": "Evolve Technology",
-      "role": "Electrical Engineer Intern",
-      "location": "Waltham, MA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://apply.workable.com/evolv-technology/j/0419C27B80/apply",
-      "postedAt": "2026-12-23T20:37:58.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Massachusetts"
-      ]
-    },
-    {
-      "company": "Penta Group",
-      "role": "Media Intelligence Intern",
-      "location": "Remote in USA",
-      "workMode": "Remote",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply",
-      "postedAt": "2026-12-23T20:07:29.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Other"
-      ]
-    },
-    {
-      "company": "Qualcomm",
-      "role": "Voice and Music Hardware Intern",
-      "location": "Cambridge, UK",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://qualcomm.eightfold.ai/careers/job/446721846554",
-      "postedAt": "2026-12-23T19:58:11.000Z",
-      "source": "simplify",
-      "region": "International",
-      "countries": [
-        "GB"
-      ],
-      "regions": [
-        "England"
-      ]
-    },
-    {
-      "company": "INTERA",
-      "role": "Environmental Science Intern - Data Management & Technology",
-      "location": "Richland, WA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187",
-      "postedAt": "2026-12-23T19:43:14.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Washington"
-      ]
-    },
-    {
-      "company": "Amii",
-      "role": "Machine Learning Resident",
-      "location": "Calgary, AB, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://amii.bamboohr.com/careers/263/",
-      "postedAt": "2026-12-23T19:40:11.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Alberta"
-      ]
-    },
-    {
-      "company": "Port Authority NY NJ",
-      "role": "Roadside Tolling and Data Analytics Intern",
-      "location": "NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
-      "postedAt": "2026-12-23T19:39:25.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
-      "company": "NetApp",
-      "role": "AI Intern",
-      "location": "San Jose, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors",
-      "postedAt": "2026-12-23T19:32:34.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "TE Connectivity",
-      "role": "Product Management Intern",
-      "location": "Middletown, PA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors",
-      "postedAt": "2026-12-23T19:21:03.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Pennsylvania"
-      ]
-    },
-    {
-      "company": "CTP",
-      "role": "Analytics Intern",
-      "location": "United States",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Spring 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern",
-      "postedAt": "2026-12-23T19:11:51.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Other"
-      ]
-    },
-    {
-      "company": "tarte cosmetics",
-      "role": "Product Development Intern",
-      "location": "NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply",
-      "postedAt": "2026-12-23T17:37:54.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
-      "company": "Samsung Research America",
-      "role": "Research Intern - Agentic Browser Research Engineer",
-      "location": "Mountain View, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
-      "postedAt": "2026-12-23T17:14:30.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Engelhart",
-      "role": "Quantitative Research Intern",
-      "location": "Houston, TX",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
-      "postedAt": "2026-12-23T16:08:16.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Texas"
-      ]
-    },
-    {
-      "company": "Pirelli",
-      "role": "Software Development Assistant Intern - Undergraduate Placement",
-      "location": "Carlisle, UK",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors",
-      "postedAt": "2026-12-23T15:59:03.000Z",
-      "source": "simplify",
-      "region": "International",
-      "countries": [
-        "GB"
-      ],
-      "regions": [
-        "Carlisle"
-      ]
-    },
-    {
-      "company": "Qube Research & Technologies",
-      "role": "Quantitative Research Intern",
-      "location": "Houston, TX",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
-      "postedAt": "2026-12-23T15:45:04.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Texas"
-      ]
-    },
-    {
-      "company": "Veolia",
-      "role": "Manufacturing Software Engineer Intern",
-      "location": "Boulder, CO",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000168774989",
-      "postedAt": "2026-12-23T15:44:33.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Colorado"
-      ]
-    },
-    {
-      "company": "INNIO",
-      "role": "Product Management Intern",
-      "location": "Waukesha, WI",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false",
-      "postedAt": "2026-12-23T15:44:31.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Wisconsin"
-      ]
-    },
-    {
-      "company": "CACI",
-      "role": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
-      "location": "Danbury, CT",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "Spring 2027",
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
-      "postedAt": "2026-12-23T15:36:12.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Connecticut"
-      ]
-    },
-    {
-      "company": "Engelhart",
-      "role": "Power & Gas Research Intern",
-      "location": "Houston, TX",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Winter 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8511545",
-      "postedAt": "2026-12-23T15:33:04.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Texas"
-      ]
-    },
-    {
-      "company": "Honda",
-      "role": "Information Technology/Data Analytics Co-op Intern",
-      "location": "Alpharetta, GA, Marysville, OH, Alabama",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "Fall 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://careers.honda.com/us/en/job/13758",
-      "postedAt": "2026-12-23T15:00:14.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Georgia",
-        "Ohio",
-        "Alabama"
       ]
     },
     {
@@ -1355,704 +2826,6 @@
       ]
     },
     {
-      "company": "Nowadays",
-      "role": "Product Engineer Intern",
-      "location": "SF",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Winter 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "HCompany",
-      "role": "Research Intern",
-      "location": "London, UK",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Winter 2027"
-      ],
-      "degrees": [
-        "PhD"
-      ],
-      "experienceLevel": "Advanced",
-      "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "International",
-      "countries": [
-        "GB"
-      ],
-      "regions": [
-        "England"
-      ]
-    },
-    {
-      "company": "HCompany",
-      "role": "Research Intern - PhD, Reinforcement Learning Team",
-      "location": "London, UK",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Winter 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application?embed=true",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "International",
-      "countries": [
-        "GB"
-      ],
-      "regions": [
-        "England"
-      ]
-    },
-    {
-      "company": "SPS Commerce",
-      "role": "Software Engineer Intern",
-      "location": "Minneapolis, MN",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Minnesota"
-      ]
-    },
-    {
-      "company": "Viavi Solutions",
-      "role": "Software Engineering Co-op",
-      "location": "Bothell, WA",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Washington"
-      ]
-    },
-    {
-      "company": "Neurocrine Biosciences",
-      "role": "Omnichannel Analytics Intern",
-      "location": "San Diego, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Neurocrine Biosciences",
-      "role": "R&D IT Analyst & Applied AI Intern",
-      "location": "San Diego, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Neurocrine Biosciences",
-      "role": "Clinical Solutions Data Engineering Intern",
-      "location": "San Diego, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Overview Energy",
-      "role": "Electrical Engineering Intern",
-      "location": "Ashburn, VA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Virginia"
-      ]
-    },
-    {
-      "company": "Overview Energy",
-      "role": "Embedded Systems Intern",
-      "location": "Ashburn, VA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Virginia"
-      ]
-    },
-    {
-      "company": "Motorola Solutions",
-      "role": "Data Scientist Intern",
-      "location": "Schaumburg, IL",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Illinois"
-      ]
-    },
-    {
-      "company": "Booz Allen",
-      "role": "Hardware Test Engineer Intern",
-      "location": "Rome, NY",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
-      "company": "Analog Devices",
-      "role": "Analog Design Engineer Intern",
-      "location": "Chandler, AZ",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Arizona"
-      ]
-    },
-    {
-      "company": "LEGO",
-      "role": "Analytics Intern",
-      "location": "London, UK",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "International",
-      "countries": [
-        "GB"
-      ],
-      "regions": [
-        "England"
-      ]
-    },
-    {
-      "company": "Moss & Associates",
-      "role": "Data Analytics Intern",
-      "location": "Fort Lauderdale, FL",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Spring 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Florida"
-      ]
-    },
-    {
-      "company": "Weave",
-      "role": "Data Engineer Intern",
-      "location": "Lehi, UT",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Utah"
-      ]
-    },
-    {
-      "company": "Adobe",
-      "role": "GTM AI Product Management Intern",
-      "location": "San Jose, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Adobe",
-      "role": "GTM AI Engineer Intern",
-      "location": "San Jose, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Mistral AI",
-      "role": "Applied Scientist Intern",
-      "location": "London, UK, Île-de-France, France",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Master's"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c/application?embed=true",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "International",
-      "countries": [
-        "GB",
-        "FR"
-      ],
-      "regions": [
-        "England",
-        "Ile-de-France"
-      ]
-    },
-    {
-      "company": "Micron Technology",
-      "role": "DRAM and Emerging Memory Test Development Engineer Intern",
-      "location": "Boise, ID",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Idaho"
-      ]
-    },
-    {
-      "company": "Genentech",
-      "role": "Intern - Multiple Teams",
-      "location": "South SF",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Other",
-        "California"
-      ]
-    },
-    {
-      "company": "Silna Health",
-      "role": "AI Deployment Analyst Intern",
-      "location": "NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
-      "company": "Delta Dental",
-      "role": "Application Development Intern - Application Development",
-      "location": "Okemos, MI",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Spring 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586",
-      "postedAt": "2026-12-23T00:00:00.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Michigan"
-      ]
-    },
-    {
-      "company": "Meta",
-      "role": "Research Intern - Machine Perception for Input and Interaction, PhD",
-      "location": "Sunnyvale, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://www.metacareers.com/jobs/954075164459022",
-      "postedAt": "2026-12-22T23:59:36.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Synopsys",
-      "role": "Agentic AI for Digital Implementation Intern",
-      "location": "Sunnyvale, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://synopsys.avature.net/careers/JobDetail/20153",
-      "postedAt": "2026-12-22T23:30:20.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Synopsys",
-      "role": "AI Intern",
-      "location": "Sunnyvale, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://synopsys.avature.net/careers/JobDetail/20168",
-      "postedAt": "2026-12-22T23:30:18.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Infleqtion",
-      "role": "Quantum Software Intern",
-      "location": "Chicago, IL",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
-      "postedAt": "2026-12-22T23:27:50.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Illinois"
-      ]
-    },
-    {
-      "company": "Tesla",
-      "role": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
-      "location": "Palo Alto, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://www.tesla.com/careers/search/job/293429",
-      "postedAt": "2026-12-22T23:11:43.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Port Authority NY NJ",
-      "role": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
-      "location": "NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
-      "postedAt": "2026-12-22T23:05:02.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
       "company": "Encepta",
       "role": "Data Architecture Co-op",
       "location": "Burnaby, BC, Canada",
@@ -2095,105 +2868,6 @@
       ],
       "regions": [
         "British Columbia"
-      ]
-    },
-    {
-      "company": "Samsung Research America",
-      "role": "SoC Modeling Intern",
-      "location": "Mountain View, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
-      "postedAt": "2026-12-22T23:01:27.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Tapestry",
-      "role": "Software Engineer Intern - Backend",
-      "location": "NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Winter 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
-      "postedAt": "2026-12-22T21:57:55.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "New York"
-      ]
-    },
-    {
-      "company": "CYLNDR Studios",
-      "role": "Junior Developer Intern",
-      "location": "Durham, NC, NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
-      "postedAt": "2026-12-22T21:49:22.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "North Carolina",
-        "New York"
-      ]
-    },
-    {
-      "company": "Element Biosciences",
-      "role": "Embedded Systems Intern",
-      "location": "San Diego, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
-      "postedAt": "2026-12-22T21:01:24.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
       ]
     },
     {
@@ -2242,30 +2916,6 @@
       ]
     },
     {
-      "company": "Vallourec",
-      "role": "Supply Chain Planning & Business Intelligence Intern",
-      "location": "Houston, TX",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42",
-      "postedAt": "2026-12-22T19:38:50.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Texas"
-      ]
-    },
-    {
       "company": "Rally Assets",
       "role": "Impact Analyst Intern - Two positions available",
       "location": "Toronto, ON, Canada",
@@ -2287,198 +2937,6 @@
       ],
       "regions": [
         "Ontario"
-      ]
-    },
-    {
-      "company": "Savannah River National Laboratory",
-      "role": "Global Security Software Engineer ASPIRE Undergraduate Intern",
-      "location": "Aiken, SC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
-      "postedAt": "2026-12-22T19:28:44.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "South Carolina"
-      ]
-    },
-    {
-      "company": "AccuWeather",
-      "role": "Forecasting Intern",
-      "location": "Wichita, KS",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792",
-      "postedAt": "2026-12-22T19:27:52.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Kansas"
-      ]
-    },
-    {
-      "company": "Waymo",
-      "role": "Machine Learning Intern",
-      "location": "Mountain View, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
-      "postedAt": "2026-12-22T19:26:38.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Eaton",
-      "role": "Electronics Hardware Engineer Intern - Research & Development Engineering",
-      "location": "Moon Twp, PA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Master's"
-      ],
-      "experienceLevel": "Senior",
-      "url": "https://eaton.eightfold.ai/careers/job/687240985494",
-      "postedAt": "2026-12-22T19:11:59.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Pennsylvania"
-      ]
-    },
-    {
-      "company": "Illinois Tool Works",
-      "role": "Software Development Intern",
-      "location": "Florida",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://careers.itw.com/global/en/job/JR11781",
-      "postedAt": "2026-12-22T19:11:26.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Florida"
-      ]
-    },
-    {
-      "company": "Tapestry",
-      "role": "AI PhD Resident - Research Scientist",
-      "location": "Mountain View, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "PhD"
-      ],
-      "experienceLevel": "Advanced",
-      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994309002",
-      "postedAt": "2026-12-22T18:55:08.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Phoenix Contact",
-      "role": "Business Intelligence Intern",
-      "location": "Harrisburg, PA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
-      "postedAt": "2026-12-22T16:55:59.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "Pennsylvania"
-      ]
-    },
-    {
-      "company": "Intuitive Surgical",
-      "role": "Computer Vision Software Engineer Intern",
-      "location": "Sunnyvale, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "PhD"
-      ],
-      "experienceLevel": "Advanced",
-      "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
-      "postedAt": "2026-12-22T16:22:57.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
       ]
     },
     {
@@ -2506,103 +2964,6 @@
       ],
       "regions": [
         "Quebec"
-      ]
-    },
-    {
-      "company": "Bosch Home Comfort",
-      "role": "Software Engineer Intern - Agentic AI Platform",
-      "location": "Sunnyvale, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-      "postedAt": "2026-12-22T14:01:17.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Tesla",
-      "role": "Software Engineer Intern - Integration Tools",
-      "location": "Palo Alto, CA",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://www.tesla.com/careers/search/job/293543",
-      "postedAt": "2026-12-22T02:55:30.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "California"
-      ]
-    },
-    {
-      "company": "Rolls-Royce Motorcars",
-      "role": "IT Innovation & Research Intern - Summer 2027",
-      "location": "Greenville, SC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors",
-      "postedAt": "2026-12-22T02:15:11.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "South Carolina"
-      ]
-    },
-    {
-      "company": "Rolls-Royce Motorcars",
-      "role": "Production Digitalization Intern - Data / Computer Science",
-      "location": "Woodruff, SC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors",
-      "postedAt": "2026-12-22T02:15:06.000Z",
-      "source": "simplify",
-      "region": "United States",
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "South Carolina"
       ]
     },
     {
@@ -2835,6 +3196,30 @@
       ],
       "regions": [
         "Ontario"
+      ]
+    },
+    {
+      "company": "Sunoco",
+      "role": "IT Product Intern - Data and Analytics",
+      "location": "Calgary, AB, Canada",
+      "workMode": "In-person",
+      "isCoop": false,
+      "terms": [
+        "Spring 2027"
+      ],
+      "degrees": [
+        "Bachelor's"
+      ],
+      "experienceLevel": "Junior",
+      "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1",
+      "postedAt": "2026-12-21T00:00:00.000Z",
+      "source": "simplify",
+      "region": "Canada",
+      "countries": [
+        "CA"
+      ],
+      "regions": [
+        "Alberta"
       ]
     },
     {
@@ -3207,406 +3592,6 @@
       ],
       "regions": [
         "Quebec"
-      ]
-    },
-    {
-      "company": "Synopsys",
-      "role": "AI Engineering Intern (Summer 2027)",
-      "location": "Mississauga, ON",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "",
-      "url": "https://synopsys.avature.net/careers/JobDetail/20043",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "canadian-tech-internships",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Superhuman",
-      "role": "Machine Learning Research Intern",
-      "location": "Toronto, ON, Canada, NYC",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA",
-        "US"
-      ],
-      "regions": [
-        "Ontario",
-        "New York"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "Capital Markets Co-op - QTS, Software Developer",
-      "location": "Bedford, NS, Canada",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Nova Scotia"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "Data Analyst Intern",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "Technical Systems Analyst Co-op",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "Capital Markets Data Analyst Co-op",
-      "location": "Toronto, ON",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [],
-      "degrees": [],
-      "experienceLevel": "",
-      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403-1",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "canadian-tech-internships",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "Summer Markets Data Analyst Intern",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "2027 Capital Markets Intern - COO Group - Data Analyst",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "Capital Markets Data Analyst Co-op - COO Group",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403-1",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "Technical Systems Analyst Co-op - Technology & Operations",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Mackenzie Investments",
-      "role": "AI Program Intern",
-      "location": "Ontario, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Royal Bank of Canada",
-      "role": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
-      "location": "Bedford, NS, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Nova Scotia"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "role": "PhD Research Intern - Agentic Cybersecurity",
-      "location": "Canada, Santa Clara, CA, United States",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "PhD"
-      ],
-      "experienceLevel": "Advanced",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA",
-        "US"
-      ],
-      "regions": [
-        "Other",
-        "California"
-      ]
-    },
-    {
-      "company": "Scotiabank",
-      "role": "GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": true,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
-      "postedAt": "2026-12-15T19:21:05.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Canadian Strategic Missions",
-      "role": "Engineering Intern",
-      "location": "Waterloo, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "N/A"
-      ],
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "experienceLevel": "Intermediate",
-      "url": "https://csmc.bamboohr.com/careers/66/",
-      "postedAt": "2026-12-15T15:10:56.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Celestica",
-      "role": "Engineering AI Development Intern",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Spring 2027"
-      ],
-      "degrees": [],
-      "experienceLevel": "Junior",
-      "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors",
-      "postedAt": "2026-12-15T02:54:01.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
-      ]
-    },
-    {
-      "company": "Celestica",
-      "role": "Engineering Data Analytics Intern",
-      "location": "Toronto, ON, Canada",
-      "workMode": "In-person",
-      "isCoop": false,
-      "terms": [
-        "Summer 2027"
-      ],
-      "degrees": [
-        "Bachelor's"
-      ],
-      "experienceLevel": "Junior",
-      "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors",
-      "postedAt": "2026-12-15T02:54:01.000Z",
-      "source": "simplify",
-      "region": "Canada",
-      "countries": [
-        "CA"
-      ],
-      "regions": [
-        "Ontario"
       ]
     }
   ]
